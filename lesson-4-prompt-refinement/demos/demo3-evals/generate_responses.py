@@ -8,10 +8,10 @@ bedrock = boto3.client("bedrock-runtime", region_name="us-east-1")
 s3 = boto3.client("s3")
 
 # ARN of the versioned prompt created in Demo 1.
-PROMPT_VERSION_ARN = "<VERSION_ARN>"
+PROMPT_VERSION_ARN = "arn:aws:bedrock:us-east-1:573978148943:prompt/IX3JOQVPV1:3"
 
 OUTPUT_FILE = "eval_responses.jsonl"
-S3_BUCKET   = "<YOUR_S3_BUCKET_NAME>"
+S3_BUCKET   = "simeonn-eval-demo"
 S3_KEY      = "lesson-4/eval_responses.jsonl"
 
 # ---------------------------------------------------------------------------

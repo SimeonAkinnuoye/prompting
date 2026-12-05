@@ -5,11 +5,11 @@ import boto3
 # ---------------------------------------------------------------------------
 bedrock = boto3.client("bedrock-runtime", region_name="us-east-1")
 
-MODEL_ID = "amazon.nova-pro-v1:0"
+MODEL_ID = "us.amazon.nova-pro-v1:0"
 
 # Guardrail created in the Bedrock console.
 # Replace with the Guardrail ID and version copied from the console.
-GUARDRAIL_ID = "<YOUR_GUARDRAIL_ID>"
+GUARDRAIL_ID = "wkbwjgjpcbvz"
 GUARDRAIL_VERSION = "1"
 
 SYSTEM_PROMPT = """\
